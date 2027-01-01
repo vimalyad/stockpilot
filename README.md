@@ -2,6 +2,12 @@
 
 StockPilot is an original **multi-warehouse inventory and procurement platform**. It manages supplier-linked products, physical stock, customer reservations, transfers and purchase orders. FastAPI and PostgreSQL enforce stock rules; React and TypeScript provide the operational workspace; Redis and Celery refresh reports in the background. The delivery platform includes Docker, Kubernetes, Helm, security gates, Prometheus/Grafana, Argo CD and Terraform.
 
+## Trace an inventory change
+
+Start with ten units available at one warehouse. Reserve three, then try to transfer eight to another warehouse. Only seven are available, so the transfer should fail without changing either balance. Release the reservation and retry. Compare the resulting movement history with the on-hand balances.
+
+Explore the [backend](backend/), [workspace](frontend/) and [deployment files](deploy/) alongside the walkthrough.
+
 ## Product walkthrough
 
 | Workspace | Behaviour |
